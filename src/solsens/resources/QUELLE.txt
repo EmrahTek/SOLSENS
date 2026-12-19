@@ -1,0 +1,10 @@
+Amtliches Ortschaftenverzeichnis, CSV WGS84
+Quelle: Bundesamt für Landestopografie swisstopo
+https://www.swisstopo.admin.ch/de/amtliches-ortschaftenverzeichnis
+
+Für die Verbreitung und Bearbeitung, auch zu kommerziellen Zwecken,
+ist die Quellenangabe obligatorisch.
+https://www.swisstopo.admin.ch/de/nutzungsbedingungen-kostenlose-geodaten-und-geodienste
+
+Die lokale Datei stammt unverändert aus SOLSENS V3. Bezugsdatum unbekannt.
+SHA-256: 293f833f237d7aa4ecea13d7ca9dca8dc9ad64820773d5b0abfc6c95a159c267

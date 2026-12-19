@@ -10,7 +10,6 @@ __pycache__/
 *.pyd
 *.so
 *.tif
-*.csv
 *.ipynb
 *.html
 
@@ -40,7 +39,6 @@ dist/
 *.mp4
 *.jpg
 *.jpeg
-*.txt
 *.pdf
 *.las
 *.laz

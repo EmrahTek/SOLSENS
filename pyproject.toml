@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solsens"
+dynamic = ["version", "dependencies"]
+description = "SOLSENS – Messauswertung für PV-Ausrichtungen"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[project.gui-scripts]
+solsens = "solsens.main:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "solsens.__version__"}
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"solsens.resources" = ["*.csv", "*.txt"]

@@ -12,15 +12,56 @@ Sie benötigen Python 3.12 und eine grafische Desktop-Umgebung. Der erste Befehl
 
 ### Windows mit PowerShell
 
-Öffnen Sie im Projektordner ein PowerShell-Fenster. Die Befehle verwenden die virtuelle Umgebung direkt. Die PowerShell-Ausführungsrichtlinie kann in ihrer bisherigen Einstellung bleiben.
+Öffnen Sie PowerShell im Ordner, in dem `start.py` und `requirements.txt`
+liegen. Falls nach dem Entpacken zwei Ordner namens `SOLSENS-main`
+ineinander liegen, öffnen Sie den inneren Ordner.
+
+Prüfen Sie, ob die benötigten Dateien vorhanden sind.
+
+```powershell
+Test-Path .\start.py
+Test-Path .\requirements.txt
+Test-Path .\src\solsens\resources\AMTOVZ_CSV_WGS84.csv
+```
+
+Alle drei Befehle sollen `True` ausgeben. Prüfen Sie bei `False` zuerst den
+Ordner. Fehlt eine Datei im Projektordner, laden Sie den aktuellen Branch
+`main` erneut als ZIP herunter und entpacken Sie ihn vollständig.
+
+Prüfen Sie die Python-Version.
+
+```powershell
+py -3.12 --version
+```
+
+Wenn `Python 3.12.x` angezeigt wird, fahren Sie mit der virtuellen Umgebung
+fort. Falls Python 3.12 fehlt, installieren Sie es mit diesem Befehl.
+
+```powershell
+winget install --id Python.Python.3.12 --exact --source winget
+```
+
+Falls `winget` nicht verfügbar ist, verwenden Sie den offiziellen
+[Windows-Download von Python](https://www.python.org/downloads/windows/).
+Öffnen Sie nach der Installation ein neues PowerShell-Fenster im
+Projektordner und wiederholen Sie die Versionsprüfung.
+
+Erstellen Sie beim ersten Start die virtuelle Umgebung und installieren Sie
+die Abhängigkeiten. Für diesen Schritt brauchen Sie normalerweise
+Internetzugang. Führen Sie den zweiten Befehl aus, sobald der erste
+erfolgreich abgeschlossen ist.
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe start.py
+.\.venv\Scripts\python.exe -m pip install -r .\requirements.txt
 ```
 
-Falls PowerShell den Befehl `py` nicht findet, prüfen Sie, ob der Python-Launcher für Windows und Python 3.12 installiert sind.
+Starten Sie SOLSENS aus demselben Projektordner. Für spätere Starts genügt
+dieser Befehl.
+
+```powershell
+.\.venv\Scripts\python.exe .\start.py
+```
 
 ### Linux und macOS
 
